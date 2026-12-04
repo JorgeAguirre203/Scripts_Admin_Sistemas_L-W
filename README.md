@@ -51,7 +51,7 @@ Scripts_Admin_Sistemas_L-W-main/
 
 1. Clona o descarga el repositorio en tu equipo:
    ```bash
-   git clone <URL-DE-TU-REPOSITORIO>
+   git clone https://github.com/JorgeAguirre203/Scripts_Admin_Sistemas_L-W/tree/main
    cd Scripts_Admin_Sistemas_L-W-main/Downloads
    ```
 2. Otorga permisos de ejecución a los scripts que vayas a utilizar:
